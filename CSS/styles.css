@@ -1,0 +1,622 @@
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+                                        /* Home Page Section */
+
+body {
+    background-color: rgb(213, 230, 213);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #243a29;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo a {
+     text-decoration: none;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d19900;
+}
+
+.donate-btn {
+    background: #ebd408;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: black;
+}
+
+/* Hero Image */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1661200795132-0c4f5dd51366?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    font-size: 20px 0;
+}
+
+.btn {
+    background: #ebd408;
+    padding: 12px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Content */
+.content {
+    padding: 60px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer */
+
+footer {
+    background: #243a29;
+    color: white;
+    padding: 50px 20px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    color: #b9dbc0;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #d19900;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #f1f1f1;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+                                        /* About Us Section */
+
+/* Hero */
+
+.about-hero {
+     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1729095181716-67c05e26bc94?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+              background-size: cover;
+              background-position: center;
+              color: white;
+              text-align: center;
+              padding: 200px 20px;
+}
+
+/* Mission */
+
+.about-section {
+    padding: 60px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+/* stats */
+
+.about-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.stat h3 {
+    font-size: 32px;
+    color: #59745b;
+}
+
+/* Contact */
+
+.contact-section {
+    padding: 60px;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+    .about-container,
+    .contact-container
+    .form-container
+    .contact-info {
+        flex-direction: column;
+        text-align: center;
+        
+    }
+}
+
+.about-image img {
+    width: 100%;
+}
+
+
+                                        /* Join Us Section */
+
+/* Roles */
+
+.roles {
+    padding: 60px;
+    text-align: center;
+}
+
+.roles .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Cta section */
+
+.cta {
+    background: #59745b;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 50px;
+}
+
+.form-section form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-section h2 {
+    text-align: center;
+    padding: 20px 0 10px;
+}
+
+/* Form container */
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Rows */
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Inputs */
+.form-container input,
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Textarea */
+.form-container textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Focus effect */
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+  border-color: #1b5a29;
+  outline: none;
+  box-shadow: 0 0 5px rgba(16, 194, 0, 0.3);
+}
+
+/* Button */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1b5a29;
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #1b5a29;
+  transform: translateY(-2px);
+}
+
+/* Moblie */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+/* Layout side by side */
+.form-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Main image */
+.form-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Small image */
+.small-image {
+  margin-top: 20px;
+}
+
+.small-image img {
+  width: 100%;
+  border-radius: 10px;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .form-layout {
+    flex-direction: column;
+  }
+
+  .form-image img {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+                                        /* Stories Section */
+                                        
+/* Hero */
+
+.stories-hero {
+     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1622347467193-51ba02f6db23?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* stories */
+
+.story-section {
+    padding: 40px 0 40px 0;
+}
+
+.story-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.story-image img {
+    width: 400px;
+    border-radius: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.story-text {
+    flex: 1;
+    text-align: center;
+}
+
+
+/* Families */
+
+.families {
+    text-align: center;
+    padding: 60px;
+    background: #dee9dc;
+}
+
+/* impact */
+
+.impact {
+    padding: 60px;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .story-container {
+        flex-direction: column;
+    }
+
+    .story-section2 .story-container {
+        flex-direction: column;
+    }
+
+    .story-image img {
+        width: 100%;
+    }
+}
+
+                                        /*Donate Page Section*/
+
+/*Main Donate Section*/
+
+.content {
+    background: #cfe0d0;
+}
+
+.donate-section {
+    padding: 60px;
+}
+
+.donate-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.donate-image img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+.donate-content {
+    flex: 1;
+}
+
+/*Amount buttons*/
+
+.donation-amounts {
+    margin: 20px 0;
+}
+
+.donation-amounts button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: 1px solid #1b5a29;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donation-amounts button:hover {
+    background: #1b5a29;
+    color: white;
+}
+
+/*Donation Box*/
+
+.donate-box {
+    background: White;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.payment-methods button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.payment-methods button:hover {
+    background: #1b5a29;
+    color: white;
+}
+
+.donate-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.donate-btn-main {
+    width: 100%;
+    padding: 14px;
+    background: #1b5a29;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donate-btn-main:hover {
+    background: #243a29;
+    transform: translateY(-2px);
+}
+
+/*Second image section*/
+
+.donate-extra {
+    padding: 60px;
+    background: #f4f4f4;
+}
+
+.donate-extra-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.extra-image img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+.extra-text {
+    flex: 1;
+}
+
+/*Responsive*/
+
+@media (max-width: 900px) {
+    .donate-container,
+    .donate-extra-container {
+        flex-direction: column;
+    }
+
+    .donate-image img,
+    .extra-image img {
+        width: 100%;
+    }
+}
+    
